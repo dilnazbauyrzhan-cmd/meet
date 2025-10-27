@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+}
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #4c3d7f; 
+}
+.hero-section {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+    overflow: hidden;
+}
+.hero-content {
+    flex-grow: 1;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #666;
+}
+.avatars-left, .avatars-right {
+    width: 20%; 
+    height: 350px;
+}
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+.btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+.btn-download {
+    background-color: #5c62d6;
+    color: white;
+    border: none;
+}
+.btn-info {
+    background-color: #a44cd6;
+    color: white;
+    border: none;
+}
+.btn-download:hover, .btn-info:hover {
+    opacity: 0.9;
+}
+.section-number {
+    font-size: 16px;
+    color: #ccc;
+    margin-top: 50px;
+}
+.features-images {
+    padding: 40px 0;
+    background-color: white;
+}
+.image-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.feature-img-placeholder {
+    width: 250px;
+    height: 250px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+}
+.features-text {
+    padding: 100px 0 80px;
+}
+.features-text .sub-heading {
+    display: block;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 10px;
+}
+.features-text h2 {
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.features-text .description {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #666;
+}
+.bottom-cta {
+    background-color: #4b6cb7;
+    color: white;
+    padding: 80px 0;
+    position: relative;
+    background-image: linear-gradient(to right, #4b6cb7, #182848);
+}
+.bottom-cta .section-number {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255, 255, 255, 0.2);
+}
+.bottom-cta .content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: left;
+}
+.bottom-cta h2 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+.bottom-cta p {
+    font-size: 16px;
+    margin-top: 10px;
+    max-width: 400px;
+    color: rgba(255, 255, 255, 0.8);
+}
+.large-btn {
+    padding: 15px 40px;
+    font-size: 18px;
+    background-color: #8a2be2; 
+}
+
+    </style>
+   </head>
+<body>
+    <header class="header">
+        <div class="logo">meet</div>
+    </header>
+
+    <section class="hero-section">
+        <div class="avatars-left">
+            
+        </div>
+        
+        <div class="hero-content">
+            <h1>Group Chat <br> for Everyone</h1>
+            <p>Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-download">Download v1.3</a>
+                <a href="#" class="btn btn-info">What Is It?</a>
+            </div>
+            <div class="section-number">01</div>
+        </div>
+
+        <div class="avatars-right">
+            </div>
+    </section>
+
+    <section class="features-images">
+        <div class="image-gallery">
+           <img class="feature-img-placeholder" src="image-woman-in-videocall.jpg" alt="">
+           <img class="feature-img-placeholder" src="image-women-videochatting.jpg" alt="">
+           <img class="feature-img-placeholder" src="image-men-in-meeting.jpg" alt="">
+           <img  class="feature-img-placeholder"src="image-man-texting.jpg" alt="">
+        </div>
+    </section>
+
+    <section class="features-text">
+        <div class="container">
+            <span class="sub-heading">Built for modern use</span>
+            <h2>Smarter meetings, <br> all in one place</h2>
+            <p class="description">Send messages, share files, show your screen, and record your meetings – all in one workspace. Control who can join with invite-only team access, data encryption, and data export.</p>
+        </div>
+    </section>
+
+    <section class="bottom-cta">
+        <div class="section-number">02</div>
+        <img class="content-wrapper" src="Bitmap_desktop.png" alt="">
+            <div class="text-content">
+                <h2>Experience more <br> together</h2>
+                <p>Stay connected with reliable HD messages and unlimited one-on-one and group video sessions.</p>
+            </div>
+            <a href="#" class="btn btn-download large-btn">Download v1.3</a>
+        </div>
+    </section>
+
+</body>
+</html>
